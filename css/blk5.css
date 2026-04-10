@@ -1,0 +1,29 @@
+.b5-cont {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2vw;
+  padding: 0 4vw;
+}
+
+.b5-cont>div {
+  flex: 1;
+  height: 60vh;
+  background-color: azure;
+  border-radius: 1.5vw;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  padding: 2vh 1vw;
+  flex-direction: column;
+  gap: 2vh;
+  overflow: hidden;
+}
+
+.b5-cont>div>img {
+  width: 2vw;
+  height: 2vw;
+}
